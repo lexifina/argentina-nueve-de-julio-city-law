@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/nueve-de-julio/acts",
+ "path": "argentina/buenos-aires/nueve-de-julio/acts",
+ "acts": 210,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Nueve de Julio (SIBOM)",
+ "name": "Nueve de Julio",
+ "code": "AR-B-NUEVE-DE-JULIO",
+ "language": "es",
+ "coverage": "210 acts, 210 dated versions from 2017-12-21 to 2026-10-11; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-12-21",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Boletín Oficial Municipal de Nueve de Julio (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
